@@ -137,7 +137,8 @@
     const filtered = $('search').value.trim() || $('category').value;
     $('result-count').hidden = !filtered;
     $('result-count').textContent = filtered ? `найдено: ${list.length}` : '';
-    $('empty-state').hidden = list.length !== 0 || books.length === 0;
+    $('empty-state').hidden = list.length !== 0;
+    $('empty-state').textContent = books.length === 0 ? 'готовим новую подборку книг.' : 'по вашему запросу книг не нашлось. попробуйте другое название или жанр.';
     $('load-more').hidden = list.length <= visibleLimit;
   }
   function selectionBooks() { return books.filter(book => selected.has(book.id) && available(book)); }
@@ -358,7 +359,7 @@
       syncCategoryMenu();
       const copies = availableBooks.reduce((sum, book) => sum + book.quantity, 0);
       const noun = copies % 10 === 1 && copies % 100 !== 11 ? 'книга' : copies % 10 >= 2 && copies % 10 <= 4 && (copies % 100 < 12 || copies % 100 > 14) ? 'книги' : 'книг';
-      $('catalog-stat').textContent = `${availableBooks.length} позиций · ${copies} ${noun} в наличии`;
+      $('catalog-stat').textContent = availableBooks.length ? `${availableBooks.length} позиций · ${copies} ${noun} в наличии` : 'каталог обновляется';
       selected = new Map([...selected].map(([id, quantity]) => {
         const book = availableBooks.find(item => item.id === id);
         return book ? [id, Math.min(quantity, book.quantity)] : null;
