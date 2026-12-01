@@ -2,7 +2,7 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const config = window.BOOKS_CONFIG || {};
-  const storageKey = 'cognitioverum:selected:v1';
+  const storageKey = 'batumi-books:selected:v2';
   const pageSize = 16;
   const genreOrder = [
     'Классическая литература', 'Современная проза', 'Детективы и триллеры',
