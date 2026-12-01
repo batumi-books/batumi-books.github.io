@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const config = window.COGNITIO_CONFIG || {};
+  const config = window.BOOKS_CONFIG || {};
   const storageKey = 'cognitioverum:selected:v1';
   const pageSize = 16;
   const genreOrder = [
@@ -81,7 +81,7 @@
   }
   function placeholder() {
     const box = create('div', 'cover-placeholder');
-    box.append(create('span', 'placeholder-emblem', 'CV'));
+    box.innerHTML = '<svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 11c-5-3-12-3-17-1v26c5-2 12-2 17 1 5-3 12-3 17-1V10c-5-2-12-2-17 1Z"/><path d="M24 11v26"/></svg>';
     return box;
   }
   function toggle(id) {
