@@ -157,10 +157,10 @@
   }
   function updateContactLinks() {
     const message = encodeURIComponent(selectionMessage());
-    const telegram = config.telegramUsername || 'ribka_27';
+    const telegram = config.telegramUsername || 'skot4os';
     const whatsapp = config.whatsappPhone
       ? `https://wa.me/${config.whatsappPhone}`
-      : (config.whatsappUrl || 'https://wa.me/message/MKN3QRCW27DUF1');
+      : (config.whatsappUrl || 'https://wa.me/79186794709');
     $('telegram-button').href = `https://t.me/${telegram}?text=${message}`;
     $('whatsapp-button').href = `${whatsapp}${whatsapp.includes('?') ? '&' : '?'}text=${message}`;
   }
