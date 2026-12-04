@@ -163,7 +163,7 @@
       "Нон-фикшн"
     ],
     "description": "Биография предпринимателя, его амбиций, решений и противоречий.",
-    "price": 60,
+    "price": 30,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/9.png"
@@ -177,7 +177,7 @@
       "Саморазвитие"
     ],
     "description": "Размышления о работе мозга, мышлении и личной эффективности.",
-    "price": 40,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/11.png"
@@ -190,7 +190,7 @@
       "Современная проза"
     ],
     "description": "Жизненные истории о людях, встречах и повседневных переживаниях.",
-    "price": 25,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/12.png"
@@ -204,7 +204,7 @@
       "Фантастика и фэнтези"
     ],
     "description": "Антиутопия о тотальном контроле, языке и свободе мысли.",
-    "price": 30,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/13.png"
@@ -309,7 +309,7 @@
       "Современная проза"
     ],
     "description": "Художественная проза Анастасии Бродоцкой.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/21.png"
@@ -323,7 +323,7 @@
       "Детская литература"
     ],
     "description": "Художественная проза Марии Колкер.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/22.png"
@@ -337,7 +337,7 @@
       "Эзотерика"
     ],
     "description": "Авторская методика самопомощи с упражнениями для зрения.",
-    "price": 30,
+    "price": 15,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/23.png"
@@ -352,7 +352,7 @@
       "Мистика и ужасы"
     ],
     "description": "Поиски загадочной овцы превращаются в сюрреалистическое приключение.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/27.png"
@@ -365,7 +365,7 @@
       "Современная проза"
     ],
     "description": "Два ранних романа о молодости, одиночестве и воспоминаниях.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/28.png"
@@ -380,7 +380,7 @@
       "Мистика и ужасы"
     ],
     "description": "Сюрреалистический роман о потерях, одиночестве и поиске связей.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/47.png"
@@ -393,7 +393,7 @@
       "Нон-фикшн"
     ],
     "description": "Эссе о теле, свободе и борьбе за право распоряжаться собой.",
-    "price": 60,
+    "price": 50,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/29.png"
@@ -420,7 +420,7 @@
       "Философия"
     ],
     "description": "Древний трактат о стратегии, тактике и природе противостояния.",
-    "price": 25,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/31.png"
@@ -434,7 +434,7 @@
       "Философия"
     ],
     "description": "Почему человек порой отказывается от собственной свободы.",
-    "price": 25,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/32.png"
@@ -447,7 +447,7 @@
       "Психология"
     ],
     "description": "Исследование природы человеческой агрессии и жестокости.",
-    "price": 30,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/33.png"
@@ -461,7 +461,7 @@
       "Философия"
     ],
     "description": "Размышления о нравственности, характере и искусстве жить.",
-    "price": 30,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/34.png"
@@ -475,7 +475,7 @@
       "Саморазвитие"
     ],
     "description": "Авторский взгляд на мышление и привычные картины мира.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/35.png"
@@ -502,7 +502,7 @@
       "Саморазвитие"
     ],
     "description": "Семь принципов личной эффективности и взаимодействия с людьми.",
-    "price": 30,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/37.png"
@@ -515,7 +515,7 @@
       "Саморазвитие"
     ],
     "description": "Авторский взгляд на успех, цели и особенности мышления.",
-    "price": 40,
+    "price": 25,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/38.png"
@@ -529,7 +529,7 @@
       "Саморазвитие"
     ],
     "description": "Притча о возвращении к вопросам смысла и жизненных приоритетов.",
-    "price": 30,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/39.png"
@@ -573,8 +573,8 @@
     ],
     "description": "Роман о юности, любви, утрате и одиночестве.",
     "price": 15,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/42.png"
   },
   {
@@ -586,7 +586,7 @@
       "Нон-фикшн"
     ],
     "description": "Личные принципы автора, сформированные жизненным и деловым опытом.",
-    "price": 40,
+    "price": 30,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/43.png"
@@ -628,7 +628,7 @@
       "Нон-фикшн"
     ],
     "description": "Практические советы по управлению командой и развитию лидерства.",
-    "price": 20,
+    "price": 15,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/46.png"
@@ -670,7 +670,7 @@
       "Нон-фикшн"
     ],
     "description": "Авторский взгляд на этническую историю России и её становление.",
-    "price": 25,
+    "price": 20,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/51.png"
@@ -684,8 +684,8 @@
     ],
     "description": "История эксперимента над интеллектом и цене человеческого счастья.",
     "price": 15,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/52.png"
   },
   {
@@ -710,7 +710,7 @@
       "Саморазвитие"
     ],
     "description": "Приёмы общения, убеждения и противодействия манипуляциям.",
-    "price": 40,
+    "price": 30,
     "quantity": 1,
     "status": "available",
     "image": "assets/books/54.png"
