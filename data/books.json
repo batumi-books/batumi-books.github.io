@@ -164,8 +164,8 @@
     ],
     "description": "Биография предпринимателя, его амбиций, решений и противоречий.",
     "price": 30,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/9.png"
   },
   {
@@ -435,8 +435,8 @@
     ],
     "description": "Почему человек порой отказывается от собственной свободы.",
     "price": 20,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/32.png"
   },
   {
@@ -503,8 +503,8 @@
     ],
     "description": "Семь принципов личной эффективности и взаимодействия с людьми.",
     "price": 20,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/37.png"
   },
   {
@@ -615,8 +615,8 @@
     ],
     "description": "Как распознавать опасные модели поведения и защищать свои границы.",
     "price": 20,
-    "quantity": 1,
-    "status": "available",
+    "quantity": 0,
+    "status": "sold",
     "image": "assets/books/45.png"
   },
   {
