@@ -1481,5 +1481,377 @@
     "quantity": 1,
     "status": "available",
     "image": "assets/books-new/142.jpg"
+  },
+  {
+    "id": "book-0041",
+    "author": "Николай Гоголь",
+    "title": "Мертвые души",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Сатирическое путешествие Чичикова по российской провинции.",
+    "price": 15,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10041.png"
+  },
+  {
+    "id": "book-0051",
+    "author": "Николас Спаркс",
+    "title": "Дневник памяти",
+    "genres": [
+      "Современная проза",
+      "Любовные романы"
+    ],
+    "description": "История любви, которая проходит испытание временем и памятью.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10051.png"
+  },
+  {
+    "id": "book-0074",
+    "author": "Евгений Водолазкин",
+    "title": "Лавр",
+    "genres": [
+      "Современная проза"
+    ],
+    "description": "История средневекового целителя, любви, покаяния и веры.",
+    "price": 35,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10074.png"
+  },
+  {
+    "id": "book-0100",
+    "author": "Сьюзан Чан, Мел Мелин",
+    "title": "Расшифрованное таро",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Руководство по символике и толкованию карт Таро.",
+    "price": 80,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10100.png"
+  },
+  {
+    "id": "book-0101",
+    "author": "Марина Голубева",
+    "title": "История гаданий и предсказаний",
+    "genres": [
+      "Нон-фикшн",
+      "Эзотерика"
+    ],
+    "description": "История гадательных практик и представлений о будущем.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10101.png"
+  },
+  {
+    "id": "book-0102",
+    "author": "колода таро",
+    "title": "Знаменитое таро Уэйта",
+    "genres": [
+      "Карты Таро"
+    ],
+    "description": "Краткий курс по системе предсказаний и символике карт Таро.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10102.png"
+  },
+  {
+    "id": "book-0113",
+    "author": "Стивен Кинг",
+    "title": "Мертвая зона",
+    "genres": [
+      "Детективы и триллеры",
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Дар предвидения ставит человека перед нравственным выбором.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10113.png"
+  },
+  {
+    "id": "book-0115",
+    "author": "Стивен Кинг",
+    "title": "Блейз",
+    "genres": [
+      "Детективы и триллеры"
+    ],
+    "description": "Криминальная история о похищении и трагической судьбе героя.",
+    "price": 80,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10115.png"
+  },
+  {
+    "id": "book-0116",
+    "author": "Стивен Кинг",
+    "title": "Сияние",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "Изолированный отель становится ловушкой для одной семьи.",
+    "price": 35,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10116.png"
+  },
+  {
+    "id": "book-0117",
+    "author": "Стивен Кинг",
+    "title": "11/22/63",
+    "genres": [
+      "Фантастика и фэнтези"
+    ],
+    "description": "Путешествие в прошлое ради предотвращения убийства Кеннеди.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10117.png"
+  },
+  {
+    "id": "book-0118",
+    "author": "Стивен Кинг",
+    "title": "Лавка дурных снов",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "Таинственный магазин исполняет желания за страшную цену.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10118.png"
+  },
+  {
+    "id": "book-0119",
+    "author": "Стивен Кинг",
+    "title": "Мизери",
+    "genres": [
+      "Детективы и триллеры"
+    ],
+    "description": "Писатель оказывается в плену у своей преданной поклонницы.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10119.png"
+  },
+  {
+    "id": "book-0122",
+    "author": "Стивен Кинг",
+    "title": "Кэрри",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "Травля школьницы с необычным даром приводит к трагедии.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10122.png"
+  },
+  {
+    "id": "book-0123",
+    "author": "Стивен Кинг",
+    "title": "Как писать книги",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Воспоминания писателя и практические советы о литературном ремесле.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10123.png"
+  },
+  {
+    "id": "book-0125",
+    "author": "Джордж С. Клейсон",
+    "title": "Самый богатый человек в Вавилоне",
+    "genres": [
+      "Саморазвитие"
+    ],
+    "description": "Притчи о накоплениях, финансовых привычках и обращении с деньгами.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10125.png"
+  },
+  {
+    "id": "book-0129",
+    "author": "Мари Уоллес",
+    "title": "Green Magic. Большая колдовская книга о силе трав",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Травы, их символика и применение в эзотерических практиках.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10129.png"
+  },
+  {
+    "id": "book-0139",
+    "author": "Чак Паланик",
+    "title": "Призраки",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "Гротескные истории писателей, запертых на литературном ретрите.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10139.png"
+  },
+  {
+    "id": "book-0147",
+    "author": "Колода таро",
+    "title": "The Wild Unknown Tarot. Дикое Неизвестное Таро",
+    "genres": [
+      "Карты Таро"
+    ],
+    "description": "Авторская колода Таро с образами природы и животных.",
+    "price": 100,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10147.png"
+  },
+  {
+    "id": "book-0149",
+    "author": "Колода таро",
+    "title": "Классическая колода Таро Уэйта",
+    "genres": [
+      "Карты Таро"
+    ],
+    "description": "Классическая колода с узнаваемой символикой Уэйта.",
+    "price": 45,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10149.png"
+  },
+  {
+    "id": "book-0151",
+    "author": "Колода таро",
+    "title": "Таро русских сказок",
+    "genres": [
+      "Карты Таро"
+    ],
+    "description": "Колода Таро, вдохновлённая образами русских сказок.",
+    "price": 80,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10151.png"
+  },
+  {
+    "id": "book-0157",
+    "author": "Тамара Шмидт",
+    "title": "Крайон. Хроники Акаши для управления судьбой",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Эзотерические представления о хрониках Акаши и судьбе.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10157.png"
+  },
+  {
+    "id": "book-0158",
+    "author": "Тамара Шмидт",
+    "title": "Крайон. Большая книга Силы. Ваши возможности безграничны",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Эзотерические размышления о внутренних ресурсах человека.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10158.png"
+  },
+  {
+    "id": "book-0160",
+    "author": "Юрий Супруненко, Ирина Шлионская",
+    "title": "Сакральные и культовые места мира",
+    "genres": [
+      "Нон-фикшн",
+      "Эзотерика"
+    ],
+    "description": "Путешествие по священным местам и религиозным памятникам мира.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10160.png"
+  },
+  {
+    "id": "book-0163",
+    "author": "Ронда Берн",
+    "title": "Магия",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Авторские практики благодарности и позитивного мышления.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10163.png"
+  },
+  {
+    "id": "book-0164",
+    "author": "Джозеф Мэрфи",
+    "title": "Сила подсознания. Большая книга практик для управления",
+    "genres": [
+      "Саморазвитие",
+      "Эзотерика"
+    ],
+    "description": "Практики самовнушения и работы с убеждениями в изложении автора.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10164.png"
+  },
+  {
+    "id": "book-0309",
+    "author": "Чак Паланик",
+    "title": "Проклятые",
+    "genres": [
+      "Современная проза",
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Чёрная комедия о девочке, оказавшейся в аду.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10309.png"
+  },
+  {
+    "id": "book-0338",
+    "author": "Колода таро",
+    "title": "Марсельское Таро",
+    "genres": [
+      "Карты Таро"
+    ],
+    "description": "Колода Таро в традиции марсельской иконографии.",
+    "price": 60,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10338.png"
+  },
+  {
+    "id": "book-0339",
+    "author": "Лиза Листер",
+    "title": "Witch",
+    "genres": [
+      "Эзотерика"
+    ],
+    "description": "Современный взгляд на ведьмовство и женскую силу.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books/10339.png"
   }
 ]
