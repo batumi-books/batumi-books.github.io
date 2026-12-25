@@ -714,5 +714,853 @@
     "quantity": 1,
     "status": "available",
     "image": "assets/books-new/40.jpg"
+  },
+  {
+    "id": "book-0034",
+    "author": "Стейнбек Джон",
+    "title": "О мышах и людях. Жемчужина",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Две повести о дружбе, мечтах, бедности и человеческой судьбе.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/79.jpg"
+  },
+  {
+    "id": "book-0037",
+    "author": "Стоун Ирвинг",
+    "title": "Жажда жизни",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Роман о жизни Винсента ван Гога, его страсти и одиночестве.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/132.jpg"
+  },
+  {
+    "id": "book-0039",
+    "author": "Хокинг Стивен",
+    "title": "Теория Всего",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Доступный рассказ о Вселенной, времени и чёрных дырах.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/129.jpg"
+  },
+  {
+    "id": "book-0052",
+    "author": "Кинг Стивен",
+    "title": "Зеленая миля",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "Мистическая история о милосердии и чуде в камере смертников.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/53.jpg"
+  },
+  {
+    "id": "book-0053",
+    "author": "Карнеги Дейл",
+    "title": "Как завоевывать друзей и оказывать влияние на людей",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Принципы общения, построения отношений и взаимопонимания.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/121.jpg"
+  },
+  {
+    "id": "book-0054",
+    "author": "Карнеги Дейл",
+    "title": "Как перестать беспокоиться и начать жить (тв/о)",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Практические советы о том, как справляться с беспокойством.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/50.jpg"
+  },
+  {
+    "id": "book-0055",
+    "author": "Гете Иоганн Вольфганг",
+    "title": "Фауст",
+    "genres": [
+      "Классическая литература",
+      "Мистика и ужасы"
+    ],
+    "description": "Сделка с дьяволом и вечный поиск смысла человеческой жизни.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/76.jpg"
+  },
+  {
+    "id": "book-0056",
+    "author": "Михаил Булгаков",
+    "title": "Собачье сердце",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Сатирическая повесть о границах научного эксперимента.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/126.jpg"
+  },
+  {
+    "id": "book-0057",
+    "author": "Берджесс Энтони",
+    "title": "Заводной апельсин",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Антиутопия о насилии, свободе воли и природе добра.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/35.jpg"
+  },
+  {
+    "id": "book-0058",
+    "author": "Коэльо Пауло",
+    "title": "Алхимик",
+    "genres": [
+      "Современная проза",
+      "Философия"
+    ],
+    "description": "Притча о путешествии за мечтой и поиске собственного пути.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/77.jpg"
+  },
+  {
+    "id": "book-0059",
+    "author": "Ремарк Эрих Мария",
+    "title": "Триумфальная арка",
+    "genres": [
+      "Классическая литература",
+      "Любовные романы"
+    ],
+    "description": "Любовь и одиночество в Париже накануне Второй мировой войны.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/32.jpg"
+  },
+  {
+    "id": "book-0064",
+    "author": "Стругацкий Аркадий, Стругацкий Борис",
+    "title": "Трудно быть богом",
+    "genres": [
+      "Фантастика и фэнтези"
+    ],
+    "description": "Фантастический роман о границах вмешательства в чужую историю.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/55.jpg"
+  },
+  {
+    "id": "book-0065",
+    "author": "Хаксли Олдос",
+    "title": "Возвращение в дивный новый мир",
+    "genres": [
+      "Философия",
+      "Нон-фикшн"
+    ],
+    "description": "Критический взгляд на общество потребления и массовый контроль.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/21.jpg"
+  },
+  {
+    "id": "book-0069",
+    "author": "Пелевин Виктор",
+    "title": "Искусство легких касаний",
+    "genres": [
+      "Современная проза",
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Три произведения о власти, иллюзиях и устройстве реальности.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/49.jpg"
+  },
+  {
+    "id": "book-0070",
+    "author": "Пелевин Виктор",
+    "title": "KGBT+",
+    "genres": [
+      "Современная проза",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Фантастическая сатира о творчестве и цифровом будущем.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/9.jpg"
+  },
+  {
+    "id": "book-0071",
+    "author": "Пелевин Виктор",
+    "title": "Transhumanism inc.",
+    "genres": [
+      "Современная проза",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Сатирические истории о бессмертии, технологиях и власти.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/91.jpg"
+  },
+  {
+    "id": "book-0072",
+    "author": "Пелевин Виктор",
+    "title": "Путешествие в Элевсин",
+    "genres": [
+      "Современная проза",
+      "Детективы и триллеры",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Фантастический детектив о сознании и цифровом бессмертии.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/8.jpg"
+  },
+  {
+    "id": "book-0077",
+    "author": "Пиз Аллан, Пиз Барбара",
+    "title": "Язык телодвижений. Как читать мысли окружающих по их жестам",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Популярное руководство по интерпретации жестов и мимики.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/42.jpg"
+  },
+  {
+    "id": "book-0079",
+    "author": "Чалдини Роберт",
+    "title": "Психология влияния (тв/о). Убеждай, воздействуй, защищайся",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Исследование механизмов убеждения и социального влияния.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/19.jpg"
+  },
+  {
+    "id": "book-0080",
+    "author": "Безруков Виталий",
+    "title": "Есенин",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Биографический роман о жизни и судьбе Сергея Есенина.",
+    "price": 45,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/23.jpg"
+  },
+  {
+    "id": "book-0084",
+    "author": "Франкл Виктор Эмиль",
+    "title": "Сказать жизни \"ДА!\": психолог в концлагере",
+    "genres": [
+      "Психология",
+      "Нон-фикшн"
+    ],
+    "description": "Свидетельство о концлагере и поиске смысла даже в страдании.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/141.jpg"
+  },
+  {
+    "id": "book-0085",
+    "author": "Кавашима Рюта",
+    "title": "Японская система развития интеллекта и памяти. Программа «60 дней»",
+    "genres": [
+      "Саморазвитие"
+    ],
+    "description": "Шестидесятидневная программа упражнений для памяти и внимания.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/66.jpg"
+  },
+  {
+    "id": "book-0086",
+    "author": "Кехо Джон",
+    "title": "Подсознание может все! (м/о) офсетная (60x90 1/16)",
+    "genres": [
+      "Саморазвитие",
+      "Эзотерика"
+    ],
+    "description": "Авторские практики визуализации и работы с убеждениями.",
+    "price": 15,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/15.jpg"
+  },
+  {
+    "id": "book-0087",
+    "author": "Макгонигал Келли",
+    "title": "Сила воли. Как развить и укрепить",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Психология самоконтроля, привычек и принятия решений.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/12.jpg"
+  },
+  {
+    "id": "book-0092",
+    "author": "Лабковский Михаил и др.",
+    "title": "Зоопарк в твоей голове. 25 психологических синдромов, которые мешают нам жить",
+    "genres": [
+      "Психология"
+    ],
+    "description": "Популярная психология повседневных трудностей и синдромов.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/3.jpg"
+  },
+  {
+    "id": "book-0093",
+    "author": "Фрейд Анна",
+    "title": "Психология Я и защитные механизмы",
+    "genres": [
+      "Психология"
+    ],
+    "description": "Классическая работа о психологических защитах личности.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/103.jpg"
+  },
+  {
+    "id": "book-0094",
+    "author": "Хансон Рик, Мендиус Ричард",
+    "title": "Мозг Будды: нейропсихология счастья, любви и мудрости",
+    "genres": [
+      "Психология",
+      "Саморазвитие"
+    ],
+    "description": "Размышления о связи медитации, психики и работы мозга.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/107.jpg"
+  },
+  {
+    "id": "book-0095",
+    "author": "Пропп Владимир",
+    "title": "Морфология волшебной сказки",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Исследование структуры и повторяющихся элементов волшебных сказок.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/94.jpg"
+  },
+  {
+    "id": "book-0096",
+    "author": "Кэмпбелл Джозеф",
+    "title": "Мифы для жизни",
+    "genres": [
+      "Философия",
+      "Нон-фикшн"
+    ],
+    "description": "О роли мифов в культуре и человеческой жизни.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/43.jpg"
+  },
+  {
+    "id": "book-0107",
+    "author": "Булгаков Михаил",
+    "title": "Мастер и Маргарита",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Роман о любви, свободе, добре и зле в мистической Москве.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/22.jpg"
+  },
+  {
+    "id": "book-0108",
+    "author": "Гоголь Николай Васильевич",
+    "title": "Мертвые души",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Сатирическая поэма о человеческих пороках и российском обществе.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/62.jpg"
+  },
+  {
+    "id": "book-0110",
+    "author": "Достоевский Федор Михайлович",
+    "title": "Бесы (с главой \"У Тихона\")",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Роман об идеологии, разрушительных идеях и общественном хаосе.",
+    "price": 35,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/92.jpg"
+  },
+  {
+    "id": "book-0111",
+    "author": "Достоевский Федор Михайлович",
+    "title": "Идиот",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "История князя Мышкина и столкновения доброты с жестокостью.",
+    "price": 35,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/36.jpg"
+  },
+  {
+    "id": "book-0112",
+    "author": "Сергей Есенин",
+    "title": "Заметался пожар голубой",
+    "genres": [
+      "Поэзия"
+    ],
+    "description": "Лирика о любви, природе, родине и душевных переживаниях.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/106.jpg"
+  },
+  {
+    "id": "book-0120",
+    "author": "Стивен Кинг",
+    "title": "Под Куполом",
+    "genres": [
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Город под непроницаемым куполом становится ареной борьбы за власть.",
+    "price": 80,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/28.jpg"
+  },
+  {
+    "id": "book-0121",
+    "author": "Стивен Кинг",
+    "title": "Зеленая миля",
+    "genres": [
+      "Мистика и ужасы"
+    ],
+    "description": "История о сострадании, несправедливости и необъяснимом даре.",
+    "price": 80,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/120.jpg"
+  },
+  {
+    "id": "book-0126",
+    "author": "Уильям У. Коллинз",
+    "title": "Лунный камень",
+    "genres": [
+      "Классическая литература",
+      "Детективы и триллеры"
+    ],
+    "description": "Исчезновение драгоценного алмаза и запутанное расследование.",
+    "price": 15,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/100.jpg"
+  },
+  {
+    "id": "book-0130",
+    "author": "Осип Мандельштам",
+    "title": "Шум времени",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Автобиографическая проза о детстве, культуре и ушедшей эпохе.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/117.jpg"
+  },
+  {
+    "id": "book-0131",
+    "author": "Ги де Мопассан",
+    "title": "Жизнь",
+    "genres": [
+      "Классическая литература",
+      "Любовные романы"
+    ],
+    "description": "История женщины, чьи надежды сталкиваются с реальностью жизни.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/127.jpg"
+  },
+  {
+    "id": "book-0331",
+    "author": "Джейн Остен",
+    "title": "Чувство и чувствительность",
+    "genres": [
+      "Классическая литература",
+      "Любовные романы"
+    ],
+    "description": "История двух сестёр, любви, рассудка и общественных ожиданий.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/65.jpg"
+  },
+  {
+    "id": "book-0142",
+    "author": "Пушкин Александр Сергеевич",
+    "title": "Дубровский",
+    "genres": [
+      "Классическая литература",
+      "Любовные романы"
+    ],
+    "description": "История любви, мести и несправедливости в дворянской России.",
+    "price": 15,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/73.jpg"
+  },
+  {
+    "id": "book-0143",
+    "author": "Брэм Стокер",
+    "title": "Дракула",
+    "genres": [
+      "Классическая литература",
+      "Мистика и ужасы"
+    ],
+    "description": "Готический роман о загадочном графе и борьбе с тьмой.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/90.jpg"
+  },
+  {
+    "id": "book-0144",
+    "author": "Аркадий и Борис Стругацкие",
+    "title": "Пикник на обочине",
+    "genres": [
+      "Фантастика и фэнтези"
+    ],
+    "description": "Фантастическая история о Зоне, её тайнах и человеческих желаниях.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/54.jpg"
+  },
+  {
+    "id": "book-0145",
+    "author": "Аркадий и Борис Стругацкие",
+    "title": "Понедельник начинается в субботу",
+    "genres": [
+      "Фантастика и фэнтези"
+    ],
+    "description": "Сатирическая фантастика о буднях института магии и волшебства.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/80.jpg"
+  },
+  {
+    "id": "book-0153",
+    "author": "Оскар Уайльд",
+    "title": "Тюремная исповедь",
+    "genres": [
+      "Классическая литература",
+      "Философия",
+      "Нон-фикшн"
+    ],
+    "description": "Тюремное послание о любви, страдании и духовном переосмыслении.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/111.jpg"
+  },
+  {
+    "id": "book-0154",
+    "author": "Анна Франк",
+    "title": "Дневник Анны Франк",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Подлинный дневник девочки, скрывавшейся от нацистов.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/146.jpg"
+  },
+  {
+    "id": "book-0155",
+    "author": "Олдос Хаксли",
+    "title": "О дивный новый мир",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Антиутопия о мире искусственного счастья и утраченной свободы.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/133.jpg"
+  },
+  {
+    "id": "book-0156",
+    "author": "Чехов Антон Павлович",
+    "title": "Вишневый сад. Пьесы",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Пьесы о человеческих отношениях, надеждах и уходящей эпохе.",
+    "price": 20,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/60.jpg"
+  },
+  {
+    "id": "book-0165",
+    "author": "Гоголь Н.В.",
+    "title": "Ревизор",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Комедия о чиновниках, страхе разоблачения и мнимом ревизоре.",
+    "price": 15,
+    "quantity": 2,
+    "status": "available",
+    "image": "assets/books-new/115.jpg"
+  },
+  {
+    "id": "book-0306",
+    "author": "Михаил Лермонтов",
+    "title": "Герой нашего времени",
+    "genres": [
+      "Классическая литература"
+    ],
+    "description": "Психологический портрет Печорина и его противоречивой эпохи.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/69.jpg"
+  },
+  {
+    "id": "book-0310",
+    "author": "Алексей Филатов",
+    "title": "Записки профайлера",
+    "genres": [
+      "Психология",
+      "Нон-фикшн"
+    ],
+    "description": "Популярный взгляд на профайлинг и анализ поведения людей.",
+    "price": 35,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/24.jpg"
+  },
+  {
+    "id": "book-0314",
+    "author": "Николай Гоголь",
+    "title": "Вий",
+    "genres": [
+      "Классическая литература",
+      "Мистика и ужасы"
+    ],
+    "description": "Мистическая повесть о студенте, ведьме и нечистой силе.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/20.jpg"
+  },
+  {
+    "id": "book-0315",
+    "author": "Хелен Филдинг",
+    "title": "Дневник Бриджит Джонс",
+    "genres": [
+      "Современная проза",
+      "Любовные романы"
+    ],
+    "description": "Ироничный дневник о любви, работе и повседневных неудачах.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/70.jpg"
+  },
+  {
+    "id": "book-0316",
+    "author": "Джейн Остен",
+    "title": "Доводы рассудка",
+    "genres": [
+      "Классическая литература",
+      "Любовные романы"
+    ],
+    "description": "История второй возможности для любви и преодоления сомнений.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/25.jpg"
+  },
+  {
+    "id": "book-0319",
+    "author": "Фрэнсис Скотт Фицджеральд",
+    "title": "Загадочная история Бенджамина Баттона",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези"
+    ],
+    "description": "Фантастическая история человека, стареющего в обратную сторону.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/108.jpg"
+  },
+  {
+    "id": "book-0323",
+    "author": "Лабковский Михаил и др.",
+    "title": "Зоопарк в твоей голове 2.0",
+    "genres": [
+      "Психология"
+    ],
+    "description": "Популярные объяснения психологических особенностей и трудностей.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/14.jpg"
+  },
+  {
+    "id": "book-0324",
+    "author": "Мери Шелли",
+    "title": "Франкенштейн",
+    "genres": [
+      "Классическая литература",
+      "Фантастика и фэнтези",
+      "Мистика и ужасы"
+    ],
+    "description": "Готический роман о творении, ответственности и одиночестве.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/44.jpg"
+  },
+  {
+    "id": "book-0325",
+    "author": "Густав Майринк",
+    "title": "Голем",
+    "genres": [
+      "Классическая литература",
+      "Мистика и ужасы"
+    ],
+    "description": "Мистический роман о тайнах пражского гетто и человеческой душе.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/95.jpg"
+  },
+  {
+    "id": "book-0326",
+    "author": "Дэниел Киз",
+    "title": "Таинственная история Билли Миллигана",
+    "genres": [
+      "Психология",
+      "Нон-фикшн"
+    ],
+    "description": "Документальный роман о Билли Миллигане и множественности личности.",
+    "price": 25,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/114.jpg"
+  },
+  {
+    "id": "book-0328",
+    "author": "Филипп Зимбардо",
+    "title": "Эффект Люцифера",
+    "genres": [
+      "Психология",
+      "Нон-фикшн"
+    ],
+    "description": "Исследование влияния ситуации и власти на человеческую жестокость.",
+    "price": 40,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/74.jpg"
+  },
+  {
+    "id": "book-0329",
+    "author": "Рупи Каур",
+    "title": "Milk and Honey (Молоко и мёд)",
+    "genres": [
+      "Поэзия"
+    ],
+    "description": "Стихи о любви, травме, утрате и восстановлении себя.",
+    "price": 30,
+    "quantity": 2,
+    "status": "available",
+    "image": "assets/books-new/31.jpg"
+  },
+  {
+    "id": "book-0340",
+    "author": "Джаннетт Уоллс",
+    "title": "Замок из стекла",
+    "genres": [
+      "Нон-фикшн"
+    ],
+    "description": "Мемуары о непростом детстве, семье и взрослении.",
+    "price": 30,
+    "quantity": 1,
+    "status": "available",
+    "image": "assets/books-new/142.jpg"
   }
 ]
