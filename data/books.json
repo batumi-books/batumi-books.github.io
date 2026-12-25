@@ -180,7 +180,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/11.png"
+    "image": "assets/books-new/88.jpg"
   },
   {
     "id": "bb-2026-015",
@@ -193,7 +193,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/12.png"
+    "image": "assets/books-new/82.jpg"
   },
   {
     "id": "bb-2026-016",
@@ -285,7 +285,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/19.png"
+    "image": "assets/books-new/112.jpg"
   },
   {
     "id": "bb-2026-023",
@@ -299,7 +299,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/20.png"
+    "image": "assets/books-new/131.jpg"
   },
   {
     "id": "bb-2026-024",
@@ -340,7 +340,7 @@
     "price": 15,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/23.png"
+    "image": "assets/books-new/145.jpg"
   },
   {
     "id": "bb-2026-027",
@@ -355,7 +355,7 @@
     "price": 25,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/27.png"
+    "image": "assets/books-new/104.jpg"
   },
   {
     "id": "bb-2026-028",
@@ -368,7 +368,7 @@
     "price": 25,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/28.png"
+    "image": "assets/books-new/2.jpg"
   },
   {
     "id": "bb-2026-029",
@@ -383,7 +383,7 @@
     "price": 25,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/47.png"
+    "image": "assets/books-new/68.jpg"
   },
   {
     "id": "bb-2026-030",
@@ -423,7 +423,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/31.png"
+    "image": "assets/books-new/39.jpg"
   },
   {
     "id": "bb-2026-033",
@@ -450,7 +450,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/33.png"
+    "image": "assets/books-new/96.jpg"
   },
   {
     "id": "bb-2026-035",
@@ -464,7 +464,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/34.png"
+    "image": "assets/books-new/101.jpg"
   },
   {
     "id": "bb-2026-036",
@@ -478,7 +478,7 @@
     "price": 25,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/35.png"
+    "image": "assets/books-new/93.jpg"
   },
   {
     "id": "bb-2026-037",
@@ -492,7 +492,7 @@
     "price": 40,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/36.png"
+    "image": "assets/books-new/119.jpg"
   },
   {
     "id": "bb-2026-038",
@@ -518,7 +518,7 @@
     "price": 25,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/38.png"
+    "image": "assets/books-new/118.jpg"
   },
   {
     "id": "bb-2026-040",
@@ -547,7 +547,7 @@
     "price": 20,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/40.png"
+    "image": "assets/books-new/57.jpg"
   },
   {
     "id": "bb-2026-042",
@@ -713,6 +713,6 @@
     "price": 30,
     "quantity": 1,
     "status": "available",
-    "image": "assets/books/54.png"
+    "image": "assets/books-new/40.jpg"
   }
 ]
