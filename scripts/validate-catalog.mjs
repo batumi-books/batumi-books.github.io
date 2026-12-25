@@ -27,12 +27,19 @@ for (const book of books) {
     if (book[key] !== book[key].trim()) throw Error(`extra whitespace: ${book.id} ${key}`);
   }
   if (book.image != null) {
-    if (!/^assets\/books\/[1-9]\d*\.png$/.test(book.image)) throw Error(`unsafe image path: ${book.id}`);
+    const isJpeg = /^assets\/books-new\/[1-9]\d*\.jpg$/.test(book.image);
+    if (!isJpeg && !/^assets\/books\/[1-9]\d*\.png$/.test(book.image)) throw Error(`unsafe image path: ${book.id}`);
     if (images.has(book.image)) throw Error(`duplicate image: ${book.image}`);
     images.add(book.image);
     const imageUrl = new URL(`../${book.image}`, import.meta.url);
-    if (!existsSync(imageUrl)) pendingImages++;
-    else {
+    if (!existsSync(imageUrl)) {
+      if (isJpeg) throw Error(`missing JPEG: ${book.id}`);
+      pendingImages++;
+    } else if (isJpeg) {
+      const bytes = readFileSync(imageUrl);
+      if (bytes.length < 4 || bytes[0] !== 0xff || bytes[1] !== 0xd8 || bytes[2] !== 0xff)
+        throw Error(`invalid JPEG signature: ${book.id}`);
+    } else {
       const header = readFileSync(imageUrl).subarray(0, 24);
       if (header.length < 24 || !header.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])) ||
           header.toString('ascii', 12, 16) !== 'IHDR' || header.readUInt32BE(16) !== 288 || header.readUInt32BE(20) !== 385)
