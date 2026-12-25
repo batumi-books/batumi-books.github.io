@@ -156,19 +156,6 @@
     "image": "assets/books/10.png"
   },
   {
-    "id": "bb-2026-013",
-    "author": "Уолтер Айзексон",
-    "title": "Илон Маск",
-    "genres": [
-      "Нон-фикшн"
-    ],
-    "description": "Биография предпринимателя, его амбиций, решений и противоречий.",
-    "price": 30,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/9.png"
-  },
-  {
     "id": "bb-2026-014",
     "author": "Андрей Курпатов",
     "title": "Красная таблетка - 2. Вся правда об успехе",
@@ -426,20 +413,6 @@
     "image": "assets/books-new/39.jpg"
   },
   {
-    "id": "bb-2026-033",
-    "author": "Эрих Фромм",
-    "title": "Бегство от свободы",
-    "genres": [
-      "Психология",
-      "Философия"
-    ],
-    "description": "Почему человек порой отказывается от собственной свободы.",
-    "price": 20,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/32.png"
-  },
-  {
     "id": "bb-2026-034",
     "author": "Эрих Фромм",
     "title": "Анатомия человеческой деструктивности",
@@ -493,19 +466,6 @@
     "quantity": 1,
     "status": "available",
     "image": "assets/books-new/119.jpg"
-  },
-  {
-    "id": "bb-2026-038",
-    "author": "Стивен Р. Кови",
-    "title": "7 навыков высокоэффективных людей",
-    "genres": [
-      "Саморазвитие"
-    ],
-    "description": "Семь принципов личной эффективности и взаимодействия с людьми.",
-    "price": 20,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/37.png"
   },
   {
     "id": "bb-2026-039",
@@ -564,20 +524,6 @@
     "image": "assets/books/41.png"
   },
   {
-    "id": "bb-2026-043",
-    "author": "Харуки Мураками",
-    "title": "Норвежский лес",
-    "genres": [
-      "Современная проза",
-      "Любовные романы"
-    ],
-    "description": "Роман о юности, любви, утрате и одиночестве.",
-    "price": 15,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/42.png"
-  },
-  {
     "id": "bb-2026-044",
     "author": "Максим Батырев",
     "title": "45 татуировок личности",
@@ -604,20 +550,6 @@
     "quantity": 1,
     "status": "available",
     "image": "assets/books/44.png"
-  },
-  {
-    "id": "bb-2026-046",
-    "author": "Джо Наварро",
-    "title": "Опасные личности",
-    "genres": [
-      "Психология",
-      "Саморазвитие"
-    ],
-    "description": "Как распознавать опасные модели поведения и защищать свои границы.",
-    "price": 20,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/45.png"
   },
   {
     "id": "bb-2026-047",
@@ -674,19 +606,6 @@
     "quantity": 1,
     "status": "available",
     "image": "assets/books/51.png"
-  },
-  {
-    "id": "bb-2026-051",
-    "author": "Дэниел Киз",
-    "title": "Цветы для Элджернона",
-    "genres": [
-      "Фантастика и фэнтези"
-    ],
-    "description": "История эксперимента над интеллектом и цене человеческого счастья.",
-    "price": 15,
-    "quantity": 0,
-    "status": "sold",
-    "image": "assets/books/52.png"
   },
   {
     "id": "bb-2026-052",
