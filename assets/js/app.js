@@ -66,7 +66,7 @@
   }
   function cover(book, detail = false) {
     const frame = create('div', 'cover');
-    if (typeof book.image === 'string' && /^assets\/books\/[1-9]\d*\.png$/.test(book.image)) {
+    if (typeof book.image === 'string' && /^assets\/(?:books\/[1-9]\d*\.png|books-new\/[1-9]\d*\.jpg)$/.test(book.image)) {
       const image = create('img');
       image.width = 288;
       image.height = 385;
